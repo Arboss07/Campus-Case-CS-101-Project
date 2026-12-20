@@ -14,6 +14,11 @@ void title()// a simple function that prints the title /intro
          << endl;
     cout << "Please enter your choice: ";
 }
+void completed (int &status){//updates staus when a location is discovered or a suspect is questioned 
+
+status = 1 ;
+
+}
 void display(string arr[], int size)//repetedly used to print suspect names and location 
 {
     for (int i = 0; i < size; i++)
@@ -45,7 +50,6 @@ return 1 + progress( p+1 , n-1 );
 
     return progress( p + 1  ,  n - 1 );
 }
-
 
 
 }
@@ -133,24 +137,24 @@ int main()
                                 cout << "You carefully inspect the area where the laptop was last seen.The desk has been disturbed, and you notice a small piece of torn fabric caught underneath the desk." << endl
                                      << "Evidence discovered: A piece of dark fabric with a small ink stain." << endl
                                      << "You carefully record the evidence in your investigation." << endl;
-                                count[0] = 1; //update the counter , this has been done at each step where it was reqiured 
+                                completed(count[2]); //update the counter , this has been done at each step where it was reqiured 
                                 break;
                             case 2: // library
                                 cout << "You speak to a student who was studying nearby around the time the laptop disappeared.The student remembers seeing someone leaving the direction of the PC lab carrying something underneath a dark jacket." << endl
                                      << "Witness information: The person appeared to be carrying a laptop-sized object." << endl
                                      << "The witness could not clearly identify the person's face." << endl;
-                                count[1] = 1;
+                                completed(count[1]);
                                 break;
                             case 3: // sir qasims office
                                 cout << "You inspect the office for information about the missing laptop.Among several documents, you discover a record showing that the laptop contained important faculty project files.You also notice that someone recently accessed information about the laptop's location and usage." << endl
                                      << "Evidence discovered: The laptop's location had been checked shortly before it disappeared." << endl;
-                                count[2] = 1;
+                                completed(count[2]);
                                 break;
                             case 4: // cafe
                                 cout << "You question the café staff about what they saw that afternoon.Raju remembers seeing Ahmad near the café shortly after the laptop disappeared." << endl
                                      << "However, Raju also remembers seeing Sir Qasim walking away from the direction of the PC lab around the same time." << endl
                                      << "Witness information: Sir Qasim was seen near the PC lab shortly before the laptop disappeared." << endl;
-                                count[3] = 1;
+                                completed(count[3]);
                                 break;
 
                             default:
@@ -187,28 +191,28 @@ int main()
                         cout << endl;
                             cout << "Ahmad seems nervous when questioned. He says he was in the library shortly before the laptop disappeared. He claims he only went near the PC lab earlier that day to collect some notes." << endl;
 
-                            count[4] = 1;
+                            completed(count[4]);
                             break;
                         case 2: // raju
                              cout << "      Suspect: " << sus_name[choice4 - 1] << endl;
                         cout << "---------------------------------------" << endl;
                         cout << endl;
                             cout << "Raju says he was working at the café when the laptop disappeared. He remembers seeing Ahmad nearby, but says he didn't see anyone clearly leaving the PC lab." << endl;
-                            count[5] = 1;
+                            completed(count[5]);
                             break;
                         case 3: // dean
                              cout << "      Suspect: " << sus_name[choice4 - 1] << endl;
                         cout << "---------------------------------------" << endl;
                         cout << endl;
                             cout << "The Dean says he was in his office dealing with faculty paperwork. He confirms that the missing laptop contained important faculty files and says only authorized faculty members knew how important those files were." << endl;
-                            count[6] = 1;
+                            completed(count[6]);
                             break;
                         case 4: // sir qasim
                              cout << "      Suspect: " << sus_name[choice4 - 1] << endl;
                         cout << "---------------------------------------" << endl;
                         cout << endl;
                             cout << "Sir Qasim appears calm. He says he was working in his office and had no reason to visit the PC lab that afternoon. He says he only learned about the missing laptop after the investigation began." << endl;
-                            count[7] = 1;
+                            completed(count[7]);
                             break;
 
                         default:
@@ -374,6 +378,7 @@ int main()
                     }
                 }
                 break;
+
                 case 7: // exiting
                     cout << "You have exited";
                     break;
@@ -384,9 +389,11 @@ int main()
             } while (choice2 != 7 && !game_over);//whole menue controll 
 
             break;
+
         case 2:
             cout << "End";
             break;
+
         default:
             cout << "Please enter valid choice: " << endl;
             break;
