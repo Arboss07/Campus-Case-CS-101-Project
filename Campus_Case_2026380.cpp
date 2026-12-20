@@ -137,7 +137,7 @@ int main()
                                 cout << "You carefully inspect the area where the laptop was last seen.The desk has been disturbed, and you notice a small piece of torn fabric caught underneath the desk." << endl
                                      << "Evidence discovered: A piece of dark fabric with a small ink stain." << endl
                                      << "You carefully record the evidence in your investigation." << endl;
-                                completed(count[2]); //update the counter , this has been done at each step where it was reqiured 
+                                completed(count[0]); //update the counter , this has been done at each step where it was reqiured 
                                 break;
                             case 2: // library
                                 cout << "You speak to a student who was studying nearby around the time the laptop disappeared.The student remembers seeing someone leaving the direction of the PC lab carrying something underneath a dark jacket." << endl
