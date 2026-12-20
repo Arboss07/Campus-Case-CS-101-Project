@@ -340,16 +340,78 @@ int main()
                             {
                                 if (accusation == 4)
                                 {
-                                    cout << "Congratulations you have solved the case Sir Qasim was the culprit ";
+                                   
+                                  cout << endl;
+                cout << "==================================================" << endl;
+                cout << "                                                  " << endl;
+                cout << "                 CASE SOLVED!                     " << endl;
+                cout << "                                                  " << endl;
+                cout << "==================================================" << endl;
+                cout << endl;
+
+                cout << "          CONGRATULATIONS, DETECTIVE!" << endl;
+                cout << endl;
+
+                cout << "       Your investigation was successful." << endl;
+                cout << "       You uncovered the truth behind the" << endl;
+                cout << "              missing laptop!" << endl;
+
+                cout << endl;
+                cout << "--------------------------------------------------" << endl;
+                cout << "                 CULPRIT REVEALED                  " << endl;
+                cout << "--------------------------------------------------" << endl;
+                cout << endl;
+
+                cout << "              SIR QASIM WAS GUILTY!" << endl;
+                cout << endl;
+
+                cout << "       All evidence pointed towards him." << endl;
+                cout << "       Case #001 has officially been closed." << endl;
+
+                cout << endl;
+                cout << "==================================================" << endl;
+                cout << "             THE CAMPUS CASE                      " << endl;
+                cout << "              CASE #001                           " << endl;
+                cout << "==================================================" << endl;
+
                                     game_over = true;
                                 }
-                                else
-                                {
-                                    cout << "GAME OVER" << endl
-                                         << sus_name[accusation - 1] << " was not the culprit " << endl
-                                         << "Better luck next time!";
-                                    game_over = true;
-                                }
+                                else {
+
+    cout << endl;
+    cout << "==================================================" << endl;
+    cout << endl;
+    cout << "                  GAME OVER                       " << endl;
+    cout << endl;
+    cout << "==================================================" << endl;
+    cout << endl;
+
+    cout << "              INVESTIGATION FAILED" << endl;
+    cout << endl;
+
+    cout << "       Unfortunately, your accusation was wrong." << endl;
+    cout << "       The real culprit remains undiscovered." << endl;
+
+    cout << endl;
+    cout << "--------------------------------------------------" << endl;
+    cout << "                THE TRUTH WAS...                   " << endl;
+    cout << "--------------------------------------------------" << endl;
+    cout << endl;
+
+    cout << "               SIR QASIM WAS GUILTY!" << endl;
+    cout << endl;
+
+    cout << "       Better luck next time, Detective!" << endl;
+    cout << endl;
+
+    cout << "==================================================" << endl;
+    cout << "              THE CAMPUS CASE                     " << endl;
+    cout << "                 CASE #001                        " << endl;
+    cout << "==================================================" << endl;
+
+    game_over = true;
+}
+                                
                             }
                         } while (accusation <= 0 || accusation > 4);
                     }
